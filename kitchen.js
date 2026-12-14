@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Play new order sound
     function playNewOrderSound() {
-        newOrderSound.play().catch(error => {
+        if (newOrderSound) newOrderSound.play().catch(error => {
             console.log("Audio playback failed:", error);
         });
     }
